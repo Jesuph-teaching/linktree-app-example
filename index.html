@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Linktree - Connect with me across all platforms">
+    <meta property="og:title" content="My Digital Hub">
+    <meta property="og:description" content="Find all my links in one place">
+    <meta property="og:type" content="website">
+    <title>My Digital Hub | Linktree</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <i class="fas fa-moon" id="themeIcon"></i>
+    </button>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Profile Section -->
+        <header class="profile-section">
+            <div class="avatar-container">
+                <img src="assets/images/profile-avatar.jpg" alt="Profile Avatar" class="avatar" id="profileAvatar">
+            </div>
+            <h1 class="profile-name" id="profileName">Loading...</h1>
+            <h2 class="profile-title" id="profileTitle">Loading...</h2>
+            <p class="profile-bio" id="profileBio">Loading...</p>
+            <div class="profile-location" id="profileLocation">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Loading...</span>
+            </div>
+        </header>
+
+        <!-- Category Filter -->
+        <nav class="category-filter" id="categoryFilter" role="navigation" aria-label="Filter links by category">
+            <!-- Categories will be dynamically generated -->
+        </nav>
+
+        <!-- Links Section -->
+        <main class="links-section" id="linksContainer" role="main">
+            <!-- Links will be dynamically generated -->
+        </main>
+
+        <!-- Analytics Section (Hidden by default) -->
+        <section class="analytics-section" id="analyticsSection" style="display: none;">
+            <h3>Click Analytics</h3>
+            <div class="analytics-grid" id="analyticsGrid">
+                <!-- Analytics will be dynamically generated -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 My Digital Hub. Built with ❤️ using vanilla HTML, CSS & JS</p>
+        <button class="analytics-toggle" id="analyticsToggle">
+            <i class="fas fa-chart-bar"></i>
+            View Analytics
+        </button>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+        <p>Loading your links...</p>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
